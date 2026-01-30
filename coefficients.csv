@@ -1,0 +1,5 @@
+marker,source_platform,target_platform,slope,intercept
+CA125,Roche cobas,Abbott ARCHITECT,1.63,1.2
+CA125,Abbott ARCHITECT,Roche cobas,0.61,-2.1
+hCG,Roche cobas,VITROS,1.91,-12.5
+PSA,Beckman DxI,Roche cobas,0.87,0.6

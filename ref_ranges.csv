@@ -1,0 +1,5 @@
+marker,platform,lower_ref,upper_ref,units
+CA125,Roche cobas,0,35,U/mL
+CA125,Abbott ARCHITECT,0,35,U/mL
+hCG,VITROS,0,5,U/L
+PSA,Roche cobas,0,4,ng/mL
